@@ -1,0 +1,112 @@
+.section-header {
+    max-width: 1294px;
+    margin: 0 auto;
+    display: flex
+;
+    justify-content: flex-end;
+    padding-bottom: 10px;
+    margin-top: 163px;
+  }
+  
+  .courses-title-zone {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+  }
+  
+  .courses-title-zone h3 {
+    margin: 0;
+    font-size: 20px;
+  }
+
+
+
+
+
+  @media (min-width: 1368px) {
+    .mflgd{
+        display: grid
+        ;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            max-width: 1370px;
+            text-align: center;
+            margin: 0 auto;
+    }
+
+
+    .item{
+        background: #bdbdbd03;
+        display: flex
+    ;
+        width: 424px;
+        height: 100px;
+        /* text-align: end; */
+        /* align-items: end; */
+        justify-content: end;
+        border-radius: 13px;
+      }
+    
+      .pone{
+            margin-right: -108px;
+        margin-top: 22px;
+      }
+      .ptwo{
+        margin-top: 51px;
+        margin-right: 21px;
+      }
+      .item img{
+        width: 88px;
+        height: 83px;
+        margin-top: 8px;
+        margin-right: 16px;
+      }
+}
+
+
+
+@media (max-width: 1368px) {
+    .mflgd{
+        display: grid
+        ;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            max-width: 1370px;
+            text-align: center;
+            margin: 0 auto;
+            overflow-x: auto; 
+white-space: nowrap;
+padding-bottom: 10px;
+    }
+
+
+    .item{
+        background: #bdbdbd03;
+        display: flex
+    ;
+        width: 424px;
+        height: 100px;
+        /* text-align: end; */
+        /* align-items: end; */
+        justify-content: end;
+        border-radius: 13px;
+      }
+    
+      .pone{
+            margin-right: -108px;
+        margin-top: 22px;
+      }
+      .ptwo{
+        margin-top: 51px;
+        margin-right: 21px;
+      }
+      .item img{
+        width: 88px;
+        height: 83px;
+        margin-top: 8px;
+        margin-right: 16px;
+      }
+}
+
+

@@ -1,0 +1,86 @@
+
+
+@media (min-width:1000px) {
+    .gdhds{
+        background: #0000000f;
+        display: grid
+    ;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 30px;
+        max-width: 1297px;
+        text-align: center;
+        margin: 0 auto;
+        border-radius: 14px;
+        margin-top:  230px;
+    }
+    
+    .boxabut{
+        background: #0000001a;
+    }
+    
+    
+    .pone{
+        margin: 0;
+        margin-top: 16px;
+    }
+    
+    
+    .ptwo{
+        margin-top: 49px;
+    }
+    
+    
+    
+    .pfour{
+        margin-top: 50px;
+    }
+    
+    .pfive{
+        margin-top: 36px;
+    }
+}
+
+
+
+
+
+
+@media (max-width:1000px) {
+    .gdhds{
+        background: #0000000f;
+        display: grid
+    ;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        max-width: 1297px;
+        text-align: center;
+        margin: 0 auto;
+        border-radius: 14px;
+        margin-top:  230px;
+    }
+    
+    .boxabut{
+        background: #0000001a;
+    }
+    
+    
+    .pone{
+        margin: 0;
+        margin-top: 16px;
+    }
+    
+    
+    .ptwo{
+        margin-top: 49px;
+    }
+    
+    
+    
+    .pfour{
+        margin-top: 50px;
+    }
+    
+    .pfive{
+        margin-top: 36px;
+    }
+}
